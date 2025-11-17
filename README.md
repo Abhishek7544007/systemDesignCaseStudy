@@ -1,2 +1,1 @@
-# systemDesignCaseStudy
 # Next.js-project
